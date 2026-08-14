@@ -1,0 +1,1648 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2026SS The Casual · Effortless Everyday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      img, video { max-width: 100%; height: auto; display: block; }
+      body { overflow-wrap: break-word; }
+
+      :root {
+        --bg: #faf8f5;
+        --fg: #2a2a2a;
+        --muted: #6b665f;
+        --line: #e5e1d9;
+        --oat: #e8e1d4;
+        --sand: #d9cfb8;
+        --khaki: #c2b598;
+        --cream: #f3efe7;
+        --oxford-blue: #8a9bb0;
+        --grey-blue: #9aa7b5;
+        --fog-blue: #b5bec9;
+        --charcoal: #2a2a2a;
+        --deep-brown: #4a3b2f;
+        --chocolate: #6b4f3a;
+        --olive-black: #33352e;
+        --serif: "Playfair Display", "Noto Serif SC", Georgia, serif;
+        --sans: "Inter", -apple-system, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: var(--sans);
+        font-weight: 300;
+        font-size: 14px;
+        line-height: 1.7;
+        letter-spacing: 0.01em;
+      }
+
+      /* ---------- 页面容器：A4 竖向比例 ---------- */
+      .page {
+        width: 100%;
+        max-width: 880px;
+        margin: 0 auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 80px 96px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .page + .page {
+        border-top: 1px solid var(--line);
+      }
+
+      /* 页码 */
+      .page-num {
+        position: absolute;
+        bottom: 40px;
+        font-size: 11px;
+        color: var(--muted);
+        letter-spacing: 0.15em;
+        font-family: var(--sans);
+      }
+      .page-num.left { left: 96px; }
+      .page-num.right { right: 96px; }
+
+      /* 标题系统 */
+      h1, h2, h3, h4 {
+        font-family: var(--serif);
+        font-weight: 400;
+        color: var(--fg);
+        margin: 0;
+      }
+
+      .section-title {
+        font-size: 11px;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        font-family: var(--sans);
+        font-weight: 400;
+        color: var(--muted);
+        margin-bottom: 32px;
+      }
+
+      .section-heading {
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 48px;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+      }
+
+      .eyebrow {
+        font-size: 10px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--muted);
+        font-family: var(--sans);
+      }
+
+      .body-text {
+        font-size: 13px;
+        line-height: 1.85;
+        color: var(--fg);
+        font-weight: 300;
+      }
+
+      .caption {
+        font-size: 10px;
+        letter-spacing: 0.15em;
+        color: var(--muted);
+        font-family: var(--sans);
+      }
+
+      .serif { font-family: var(--serif); }
+      .muted { color: var(--muted); }
+
+      /* 辅助线 */
+      .rule {
+        width: 100%;
+        height: 1px;
+        background: var(--line);
+        border: 0;
+        margin: 24px 0;
+      }
+      .rule.short { width: 40px; }
+
+      /* ---------- 通用 grid ---------- */
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      /* ---------- Section 1 封面 ---------- */
+      .cover {
+        justify-content: space-between;
+        text-align: center;
+      }
+      .cover {
+        background: #ffffff;
+      }
+      .cover-top { height: 0; }
+      .cover-main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 140px;
+        gap: 0;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        text-align: center;
+      }
+      .cover-brand {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.4em;
+        text-transform: uppercase;
+        color: #000;
+        margin-bottom: 72px;
+      }
+      .cover-title {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        font-size: 96px;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        line-height: 0.95;
+        text-transform: uppercase;
+        color: #000;
+        margin: 0 0 56px 0;
+      }
+      .cover-season {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: #000;
+        margin-bottom: 10px;
+      }
+      .cover-english {
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 0.1em;
+        color: #555;
+        margin-bottom: 48px;
+      }
+      .cover-season-cn {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+        color: #000;
+        margin-bottom: 8px;
+      }
+      .cover-chinese {
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: 0.15em;
+        color: #555;
+      }
+      .cover-image {
+        margin-top: 64px;
+        width: 100%;
+        height: 38vh;
+        min-height: 180px;
+        max-height: 340px;
+        overflow: hidden;
+      }
+      .cover-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+      }
+      .cover-moodboard { display: none; }
+
+      /* ---------- Section 2 企划概述 ---------- */
+      .brief-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 56px;
+      }
+      .brief-block {
+        margin-bottom: 28px;
+      }
+      .brief-block h3 {
+        font-size: 13px;
+        font-family: var(--sans);
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        margin-bottom: 8px;
+        color: var(--fg);
+      }
+      .brief-block p {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.8;
+        color: var(--muted);
+      }
+      .brief-images {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .brief-img {
+        aspect-ratio: 4 / 5;
+        position: relative;
+        overflow: hidden;
+      }
+      .brief-img-1 { background: linear-gradient(160deg, #f3efe7 0%, #d9cfb8 100%); }
+      .brief-img-2 { background: linear-gradient(200deg, #8a9bb0 0%, #4a5a6e 100%); }
+      .brief-img-caption {
+        position: absolute;
+        bottom: 12px;
+        left: 14px;
+        font-size: 10px;
+        letter-spacing: 0.15em;
+        color: rgba(255,255,255,0.7);
+      }
+
+      /* ---------- Section 3 构思与概念 ---------- */
+      .concept-moodboard {
+        width: 100%;
+        margin: 0 auto 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .concept-moodboard img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+      }
+      .concept-text-left p:first-of-type::first-letter {
+        font-family: var(--serif);
+        font-size: 48px;
+        float: left;
+        line-height: 0.9;
+        padding-right: 12px;
+        padding-top: 6px;
+        color: var(--fg);
+      }
+      .inspiration-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .inspiration-list li {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+        display: flex;
+        gap: 16px;
+      }
+      .inspiration-list li span.num {
+        font-family: var(--serif);
+        font-style: italic;
+        color: var(--fg);
+        min-width: 24px;
+      }
+      .big-concept {
+        font-family: var(--serif);
+        font-size: 48px;
+        line-height: 1.1;
+        font-weight: 400;
+        margin-bottom: 24px;
+        letter-spacing: -0.01em;
+      }
+      .big-concept em { font-style: italic; color: var(--muted); }
+
+      /* ---------- Section 4 色彩系统 ---------- */
+      .palette-group {
+        margin-bottom: 40px;
+      }
+      .palette-group-title {
+        font-size: 10px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+      .palette-group-title .ratio {
+        font-family: var(--serif);
+        font-style: italic;
+        letter-spacing: 0;
+        text-transform: none;
+        font-size: 13px;
+      }
+      .swatches {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px 32px;
+      }
+      .swatch {
+        width: 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        cursor: default;
+      }
+      .swatch-dot {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      }
+      .swatch-label {
+        text-align: center;
+        line-height: 1.5;
+      }
+      .swatch-name {
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        color: var(--fg);
+        display: block;
+      }
+      .swatch-en {
+        font-size: 9px;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        display: block;
+        text-transform: uppercase;
+      }
+      .swatch-hex {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 10px;
+        color: var(--muted);
+        display: block;
+        margin-top: 2px;
+      }
+
+      .palette-logic {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 32px;
+        margin-top: 24px;
+      }
+      .palette-logic h4 {
+        font-size: 12px;
+        font-family: var(--sans);
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        margin-bottom: 8px;
+      }
+      .palette-logic p {
+        margin: 0;
+        font-size: 11px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      /* ---------- Section 5 面料库 ---------- */
+      .fabric-category {
+        margin-bottom: 28px;
+      }
+      .fabric-category h3 {
+        font-size: 12px;
+        font-family: var(--sans);
+        font-weight: 500;
+        letter-spacing: 0.15em;
+        margin-bottom: 12px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--line);
+      }
+      .fabric-items {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 24px;
+      }
+      .fabric-item {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        padding: 4px 0;
+        border-bottom: 1px dotted var(--line);
+      }
+      .fabric-item .name { color: var(--fg); }
+      .fabric-detail {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .fabric-detail-item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .fabric-detail-img {
+        width: 100%;
+        aspect-ratio: 1;
+        overflow: hidden;
+      }
+      .fabric-detail-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .fabric-detail-name {
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+
+      .fabric-swatches {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-top: auto;
+        padding-top: 24px;
+      }
+      .fabric-sample {
+        aspect-ratio: 1;
+        position: relative;
+        overflow: hidden;
+        background-size: cover;
+        background-position: center;
+      }
+      .fabric-sample .fs-label {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 8px 10px;
+        font-size: 9px;
+        letter-spacing: 0.15em;
+        color: #fff;
+        background: rgba(0, 0, 0, 0.35);
+        backdrop-filter: blur(2px);
+      }
+      .fs-1 { background-image: url('https://aka.doubaocdn.com/s/GuUO7HRZus'); }
+      .fs-2 { background-image: url('https://aka.doubaocdn.com/s/DpU2UV0cxW'); }
+      .fs-3 { background-image: url('https://aka.doubaocdn.com/s/VI8c2YeL5s'); }
+      .fs-4 { background-image: url('https://aka.doubaocdn.com/s/Vd5KTgQzTs'); }
+      .fs-5 { background-image: url('https://aka.doubaocdn.com/s/4BXLCLRLd3'); }
+      .fs-6 { background-image: url('https://aka.doubaocdn.com/s/FtQUbDd1UT'); }
+
+      /* ---------- Section 6 工艺与细节 ---------- */
+      .details-page {
+        display: flex;
+        flex-direction: column;
+        gap: 56px;
+        flex: 1;
+      }
+      .craft-block {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .craft-block-header {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 16px;
+        margin-bottom: 4px;
+      }
+      .craft-block h3 {
+        font-family: var(--sans);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        margin: 0;
+        color: var(--fg);
+      }
+      .craft-block-en {
+        font-size: 10px;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .craft-block-desc {
+        font-size: 12px;
+        line-height: 1.8;
+        color: var(--muted);
+        max-width: 560px;
+        margin: 0;
+      }
+      .craft-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 48px;
+      }
+      .craft-list li {
+        display: flex;
+        gap: 16px;
+        font-size: 12px;
+        line-height: 1.7;
+        color: var(--muted);
+        padding: 6px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .craft-list li strong {
+        font-weight: 600;
+        color: var(--fg);
+        font-size: 12px;
+        white-space: nowrap;
+        min-width: 100px;
+        display: inline-block;
+      }
+        text-transform: uppercase;
+        margin-bottom: 8px;
+        color: var(--fg);
+      }
+      .sewing-principle p {
+        font-size: 11px;
+        line-height: 1.75;
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .detail-visual {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .dv-img {
+        flex: 1;
+        position: relative;
+        overflow: hidden;
+      }
+      .dv-img-1 {
+        background:
+          linear-gradient(90deg, transparent 49%, var(--line) 49%, var(--line) 51%, transparent 51%),
+          linear-gradient(180deg, #f3efe7, #e8e1d4);
+      }
+      .dv-img-2 {
+        background:
+          radial-gradient(circle at 50% 40%, rgba(255,255,255,0.8) 0%, transparent 30%),
+          linear-gradient(135deg, #c2b598, #8a7b5e);
+      }
+      .dv-label {
+        position: absolute;
+        bottom: 12px;
+        left: 14px;
+        font-size: 9px;
+        letter-spacing: 0.2em;
+        color: rgba(42,42,42,0.5);
+        text-transform: uppercase;
+      }
+
+      /* ---------- Section 7 廓形 ---------- */
+      .silhouette-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 32px;
+        margin-bottom: 48px;
+      }
+      .silhouette-card {
+        text-align: center;
+      }
+      .sil-figure {
+        aspect-ratio: 3 / 5;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .sil-figure img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .sil-outline {
+        width: 60%;
+        height: 90%;
+        position: relative;
+      }
+      /* H型 */
+      .sil-h::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 15%;
+        width: 70%; height: 100%;
+        border: 1px solid var(--fg);
+        border-radius: 40% 40% 4% 4% / 10% 10% 2% 2%;
+        background: transparent;
+      }
+      /* 箱型 */
+      .sil-b::before {
+        content: "";
+        position: absolute;
+        top: 8%; left: 8%;
+        width: 84%; height: 72%;
+        border: 1px solid var(--fg);
+        border-radius: 2px;
+        background: transparent;
+      }
+      /* O型 */
+      .sil-o::before {
+        content: "";
+        position: absolute;
+        top: 5%; left: 5%;
+        width: 90%; height: 85%;
+        border: 1px solid var(--fg);
+        border-radius: 45% 45% 25% 25% / 18% 18% 8% 8%;
+        background: transparent;
+      }
+      .silhouette-card h3 {
+        font-size: 14px;
+        letter-spacing: 0.15em;
+        margin-bottom: 4px;
+        font-family: var(--serif);
+      }
+      .silhouette-card .sil-en {
+        font-size: 9px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .silhouette-card p {
+        font-size: 11px;
+        line-height: 1.75;
+        color: var(--muted);
+        margin: 0;
+        text-align: left;
+      }
+      .cocoon-ref {
+        margin-top: 20px;
+        text-align: center;
+      }
+      .cocoon-ref img {
+        width: 100%;
+        max-height: 320px;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+      }
+      .cocoon-ref-label {
+        margin-top: 8px;
+        font-size: 9px;
+        letter-spacing: 0.15em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+
+      .silhouette-formula {
+        padding: 24px 32px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        text-align: center;
+      }
+      .silhouette-formula .label {
+        font-size: 9px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .silhouette-formula .formula {
+        font-family: var(--serif);
+        font-size: 20px;
+        line-height: 1.4;
+        letter-spacing: 0.02em;
+      }
+      .silhouette-formula .formula em {
+        font-style: italic;
+        color: var(--muted);
+      }
+
+      /* ---------- Section 8-10 Look 系列 ---------- */
+      .look-header {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+      .look-header h2 {
+        font-size: 32px;
+        margin-bottom: 8px;
+        font-weight: 400;
+      }
+      .look-header .look-sub {
+        font-size: 10px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .look-desc {
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.8;
+        color: var(--muted);
+        max-width: 520px;
+        margin: -20px auto 32px;
+      }
+      .look-grid-5 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .look-grid-5 .look-card:last-child {
+        grid-column: 2 / 3;
+      }
+      .look-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        flex: 1;
+      }
+      .look-card {
+        display: flex;
+        flex-direction: column;
+      }
+      .look-img {
+        aspect-ratio: 3 / 4;
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 8px;
+      }
+      .look-img .look-num {
+        position: absolute;
+        top: 10px;
+        left: 12px;
+        font-family: var(--serif);
+        font-size: 11px;
+        font-style: italic;
+        color: rgba(255,255,255,0.7);
+        z-index: 2;
+      }
+      .look-card:nth-child(3n+1) .look-num { color: rgba(42,42,42,0.5); }
+
+      .look-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        padding: 0 2px;
+      }
+      .look-name {
+        font-size: 10px;
+        color: var(--fg);
+        letter-spacing: 0.05em;
+      }
+      .look-fabric {
+        font-size: 9px;
+        color: var(--muted);
+        font-style: italic;
+        font-family: var(--serif);
+      }
+
+      /* Unit 1 色系：都市通勤 - 大地/燕麦/炭黑 */
+      .u1-1 { background: linear-gradient(180deg, #f3efe7 0%, #e8e1d4 100%); }
+      .u1-2 { background: linear-gradient(180deg, #2a2a2a 0%, #1a1a1a 100%); }
+      .u1-3 { background: linear-gradient(180deg, #e8e1d4 0%, #c2b598 100%); }
+      .u1-4 { background: linear-gradient(180deg, #d9cfb8 0%, #b8a988 100%); }
+      .u1-5 { background: linear-gradient(180deg, #faf8f5 0%, #f3efe7 100%); }
+      .u1-6 { background: linear-gradient(180deg, #4a3b2f 0%, #2a231c 100%); }
+      .u1-7 { background: linear-gradient(180deg, #c2b598 0%, #9e8f70 100%); }
+      .u1-8 { background: linear-gradient(180deg, #f3efe7 0%, #d9cfb8 100%); }
+      .u1-9 { background: linear-gradient(180deg, #33352e 0%, #1f201c 100%); }
+      .u1-10 { background: linear-gradient(180deg, #e8e1d4 0%, #d9cfb8 100%); }
+      .u1-11 { background: linear-gradient(180deg, #6b4f3a 0%, #4a3b2f 100%); }
+      .u1-12 { background: linear-gradient(180deg, #faf8f5 0%, #e8e1d4 100%); }
+
+      /* Unit 2 色系：海岸轻礼服 - 蓝调/裸色/深褐 */
+      .u2-1 { background: linear-gradient(180deg, #b5bec9 0%, #8a9bb0 100%); }
+      .u2-2 { background: linear-gradient(180deg, #f3efe7 0%, #e8e1d4 100%); }
+      .u2-3 { background: linear-gradient(180deg, #2a2a2a 0%, #1a1a1a 100%); }
+      .u2-4 { background: linear-gradient(180deg, #e8e1d4 0%, #c2b598 100%); }
+      .u2-5 { background: linear-gradient(180deg, #9aa7b5 0%, #6b7d92 100%); }
+      .u2-6 { background: linear-gradient(180deg, #d9cfb8 0%, #b8a988 100%); }
+      .u2-7 { background: linear-gradient(180deg, #4a3b2f 0%, #2a231c 100%); }
+      .u2-8 { background: linear-gradient(180deg, #faf8f5 0%, #f3efe7 100%); }
+      .u2-9 { background: linear-gradient(180deg, #8a9bb0 0%, #5a6c82 100%); }
+      .u2-10 { background: linear-gradient(180deg, #c2b598 0%, #9e8f70 100%); }
+      .u2-11 { background: linear-gradient(180deg, #33352e 0%, #1f201c 100%); }
+      .u2-12 { background: linear-gradient(180deg, #e8e1d4 0%, #d9cfb8 100%); }
+
+      /* Unit 3 色系：松弛度假 - 浅蓝/米白/沙金 */
+      .u3-1 { background: linear-gradient(180deg, #faf8f5 0%, #f3efe7 100%); }
+      .u3-2 { background: linear-gradient(180deg, #b5bec9 0%, #9aa7b5 100%); }
+      .u3-3 { background: linear-gradient(180deg, #e8e1d4 0%, #d9cfb8 100%); }
+      .u3-4 { background: linear-gradient(180deg, #d9cfb8 0%, #c2b598 100%); }
+      .u3-5 { background: linear-gradient(180deg, #f3efe7 0%, #e8e1d4 100%); }
+      .u3-6 { background: linear-gradient(180deg, #8a9bb0 0%, #6b7d92 100%); }
+      .u3-7 { background: linear-gradient(180deg, #c2b598 0%, #a89a7a 100%); }
+      .u3-8 { background: linear-gradient(180deg, #2a2a2a 0%, #1a1a1a 100%); }
+      .u3-9 { background: linear-gradient(180deg, #e8e1d4 0%, #c2b598 100%); }
+      .u3-10 { background: linear-gradient(180deg, #9aa7b5 0%, #7a8a9e 100%); }
+      .u3-11 { background: linear-gradient(180deg, #f3efe7 0%, #d9cfb8 100%); }
+      .u3-12 { background: linear-gradient(180deg, #4a3b2f 0%, #2a231c 100%); }
+
+      /* ---------- Section 11 单杆搭配系统 ---------- */
+      .styling-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 1px;
+        background: var(--line);
+        border: 1px solid var(--line);
+        flex: 1;
+      }
+      .styling-card {
+        background: var(--bg);
+        padding: 36px 32px;
+        display: flex;
+        flex-direction: column;
+      }
+      .styling-card .sc-num {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 11px;
+        color: var(--muted);
+        margin-bottom: 16px;
+      }
+      .styling-card h3 {
+        font-size: 20px;
+        margin-bottom: 16px;
+        font-weight: 400;
+      }
+      .styling-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .styling-card ul li {
+        font-size: 11px;
+        line-height: 1.8;
+        color: var(--muted);
+        padding: 4px 0;
+        border-bottom: 1px dotted var(--line);
+        display: flex;
+        gap: 12px;
+      }
+      .styling-card ul li::before {
+        content: "—";
+        color: var(--fg);
+        font-family: var(--serif);
+      }
+      .styling-card .formula-eq {
+        margin-top: auto;
+        padding-top: 16px;
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 13px;
+        color: var(--fg);
+        letter-spacing: 0.02em;
+      }
+
+      /* ---------- Section 12 设计总结 ---------- */
+      .conclusion {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding: 0 48px;
+      }
+      .conclusion-brand {
+        font-family: var(--serif);
+        font-size: 64px;
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        line-height: 1.1;
+        color: var(--fg);
+        margin-bottom: 20px;
+      }
+      .conclusion-collection {
+        font-size: 11px;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 48px;
+      }
+      .conclusion-divider {
+        width: 40px;
+        height: 1px;
+        background: var(--fg);
+        margin: 0 auto 48px;
+      }
+      .conclusion-series {
+        margin-bottom: 56px;
+      }
+      .conclusion-series .cs-name {
+        font-family: var(--serif);
+        font-size: 22px;
+        font-style: italic;
+        letter-spacing: 0.05em;
+        margin-bottom: 8px;
+      }
+      .conclusion-series .cs-sub {
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .conclusion-tagline {
+        font-family: var(--serif);
+        font-size: 14px;
+        font-style: italic;
+        color: var(--muted);
+        margin: 0;
+        letter-spacing: 0.02em;
+      }
+
+      /* ---------- 打印 ---------- */
+      @media print {
+        body { background: #fff; }
+        .page {
+          min-height: auto;
+          height: 297mm;
+          padding: 20mm 22mm;
+          page-break-after: always;
+          break-after: page;
+        }
+        .page + .page { border-top: 0; }
+      }
+
+      /* ---------- 响应式 ---------- */
+      @media (max-width: 900px) {
+        .page { padding: 48px 32px; }
+        .page-num.left { left: 32px; }
+        .page-num.right { right: 32px; }
+        .cover-title { font-size: 48px; }
+        .section-heading { font-size: 28px; }
+        .big-concept { font-size: 36px; }
+        .grid-2, .brief-grid, .details-layout { grid-template-columns: 1fr; gap: 32px; }
+        .silhouette-grid { grid-template-columns: 1fr; gap: 32px; }
+        .look-grid { grid-template-columns: repeat(2, 1fr); }
+        .styling-grid { grid-template-columns: 1fr; }
+        .swatches { grid-template-columns: repeat(3, 1fr); }
+        .palette-logic { grid-template-columns: 1fr; gap: 16px; }
+        .fabric-items { grid-template-columns: 1fr; }
+        .fabric-swatches { grid-template-columns: repeat(2, 1fr); }
+        .detail-row, .detail-row.three-col, .craft-list { grid-template-columns: 1fr; gap: 12px; }
+        .concept-moodboard { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+        .cm-1 { grid-row: span 1; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Section 1 · 封面 -->
+    <section class="page cover">
+      <div class="cover-main">
+        <div class="cover-brand">JIAYING CHEN</div>
+        <h1 class="cover-title">THE CASUAL</h1>
+        <div class="cover-season">2026SS CAPSULE COLLECTION</div>
+        <div class="cover-english">Effortless Everyday Wear</div>
+        <div class="cover-season-cn">2026春夏系列企划</div>
+        <div class="cover-chinese">不费力的日常</div>
+        <div class="cover-image">
+          <img src="https://aka.doubaocdn.com/s/x1BnxRwzTV" alt="THE CASUAL 系列封面图" />
+        </div>
+      </div>
+      <span class="page-num right">01 / 12</span>
+    </section>
+
+    <!-- Section 2 · 企划概述 -->
+    <section class="page">
+      <div class="eyebrow section-title">01 · Collection Brief</div>
+      <h2 class="section-heading">企划概述</h2>
+
+      <div class="brief-grid">
+        <div class="brief-left">
+          <div class="brief-block">
+            <h3>项目背景</h3>
+            <p>本系列以日常穿着为核心，打造一套可以反复穿着、跨场景搭配的高级基础款衣橱。摒弃装饰性设计，回归面料质感与穿着舒适度，解决「日常衣服不够高级、好看的衣服不舒服」的痛点，面向追求质感、偏爱低调舒适的都市女性，覆盖通勤、休闲、出行等多场景日常穿着。</p>
+          </div>
+          <div class="brief-block">
+            <h3>目标客群</h3>
+            <p>25–40 岁都市女性；审美偏向 The Row、Khaite、Studio Nicholson；拒绝 logo 和过度设计，重视天然面料、舒适剪裁和实穿性，需要一件多穿、随手抓就能出门的日常单品。</p>
+          </div>
+          <div class="brief-block">
+            <h3>系列核心目标</h3>
+            <p>1. 以天然面料为核心，用材质本身的质感说话，不依赖印花和装饰<br />2. 打造完整的胶囊衣橱系统，单品之间高度可互搭<br />3. 宽松廓形兼顾舒适度与有型，不邋遢不紧绷</p>
+          </div>
+          <div class="brief-block">
+            <h3>系列规模</h3>
+            <p>整套共 36 套 Look，分为 3 个主题单元：<br />1. Everyday Casual 日常休闲｜T恤、牛仔裤、薄外套等日常基础款<br />2. Soft Tailoring 轻通勤｜衬衫、西裤、针织等可上班可休闲的单品<br />3. Relaxed Occasion 轻场合｜连衣裙、半裙等稍正式的日常款</p>
+          </div>
+        </div>
+
+        <div class="brief-images">
+          <div class="brief-img brief-img-1">
+            <img src="https://aka.doubaocdn.com/s/cX5TJ5tW1A" alt="Urban Tailoring Detail" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="brief-img-caption">Urban Tailoring · Detail</span>
+          </div>
+          <div class="brief-img brief-img-2" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/cX5TJ5tW1A" alt="Coastal Silhouette" style="width:100%;height:100%;object-fit:cover;display:block" />
+          </div>
+        </div>
+      </div>
+
+      <span class="page-num left">02 / 12</span>
+    </section>
+
+    <!-- Section 3 · 构思与概念 -->
+    <section class="page">
+      <div class="eyebrow section-title">02 · Concept &amp; Inspiration</div>
+      <h2 class="section-heading">构思与概念</h2>
+
+      <div class="concept-moodboard">
+        <img src="https://aka.doubaocdn.com/s/7l5volHbVF" alt="Effortless Uniform 概念灵感板" />
+      </div>
+
+      <div class="grid-2">
+        <div class="concept-text-left">
+          <div class="big-concept">Effortless Chic</div>
+          <p class="body-text">灵感来自都市女性的真实日常——不需要盛装打扮，但每一件都要有质感、要舒服、要经得起反复穿。把「出门不用想」的轻松感做成一整个系列，像制服一样可靠，但比制服更松弛、更有温度。</p>
+          <p class="body-text"><strong>矛盾点：</strong>舒适但不邋遢，宽松但不垮塌，基础但不廉价——用面料和剪裁解决「休闲=随便」的偏见。</p>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px">Inspiration Source</div>
+          <ul class="inspiration-list">
+            <li><span class="num">01</span><span>风格参考：The Row 日常线、Studio Nicholson、Khaite 休闲系列</span></li>
+            <li><span class="num">02</span><span>面料灵感：棉、麻、丝、铜氨丝、羊绒等天然材质的亲肤触感</span></li>
+            <li><span class="num">03</span><span>廓形提取：茧型裤、落肩袖、卷边设计、直筒剪裁——给身体留余地</span></li>
+            <li><span class="num">04</span><span>情绪内核：松弛、自在、不费力，不用刻意打扮也体面</span></li>
+          </ul>
+          <div style="margin-top:24px">
+            <div class="eyebrow" style="margin-bottom:8px">Moodboard Keywords</div>
+            <p class="body-text" style="font-size:12px;color:var(--muted);font-style:italic;font-family:var(--serif)">肌理 · 褶皱 · 素人穿搭 · 越穿越舒服 · 松弛 · 自在 · 天然 · 日常感 · 不费力 · 体面</p>
+          </div>
+        </div>
+      </div>
+
+      <span class="page-num right">03 / 12</span>
+    </section>
+
+    <!-- Section 4 · 色彩系统 -->
+    <section class="page">
+      <div class="eyebrow section-title">03 · Colour Palette</div>
+      <h2 class="section-heading">色彩系统</h2>
+
+      <div class="palette-group">
+        <div class="palette-group-title">
+          <span>Base Neutrals · 基础中性色</span>
+          <span class="ratio">60%</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#F5F2ED"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">本白</span>
+              <span class="swatch-en">Off White</span>
+              <span class="swatch-hex">#F5F2ED</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#EDE8DF"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">米白</span>
+              <span class="swatch-en">Cream</span>
+              <span class="swatch-hex">#EDE8DF</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#D9CFC0"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">燕麦</span>
+              <span class="swatch-en">Oat</span>
+              <span class="swatch-hex">#D9CFC0</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#B5A488"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">卡其</span>
+              <span class="swatch-en">Khaki</span>
+              <span class="swatch-hex">#B5A488</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#9B8572"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">浅棕</span>
+              <span class="swatch-en">Tan</span>
+              <span class="swatch-hex">#9B8572</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-group">
+        <div class="palette-group-title">
+          <span>Denim Tones · 牛仔色调</span>
+          <span class="ratio">25%</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#A8BCC8"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">浅洗水</span>
+              <span class="swatch-en">Light Wash</span>
+              <span class="swatch-hex">#A8BCC8</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#6B8BA0"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">中牛仔</span>
+              <span class="swatch-en">Mid Denim</span>
+              <span class="swatch-hex">#6B8BA0</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#3D5266"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">深牛仔</span>
+              <span class="swatch-en">Dark Denim</span>
+              <span class="swatch-hex">#3D5266</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-group">
+        <div class="palette-group-title">
+          <span>Deep Accents · 深色点缀</span>
+          <span class="ratio">15%</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#1F2A3D"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">藏青</span>
+              <span class="swatch-en">Navy</span>
+              <span class="swatch-hex">#1F2A3D</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#2C2C2C"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">炭黑</span>
+              <span class="swatch-en">Charcoal</span>
+              <span class="swatch-hex">#2C2C2C</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-dot" style="background:#4A3728"></div>
+            <div class="swatch-label">
+              <span class="swatch-name">深棕</span>
+              <span class="swatch-en">Dark Brown</span>
+              <span class="swatch-hex">#4A3728</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-logic">
+        <div>
+          <h4>色彩逻辑</h4>
+          <p>全系列低饱和中性色，无亮色无印花。以基础中性色为底（60%）、牛仔色调为唯一色彩调剂（25%）、深色压重（15%），三色群比例平衡日常耐看。</p>
+        </div>
+        <div>
+          <h4>搭配原则</h4>
+          <p>同色系深浅搭配为主，牛仔蓝作为唯一的「色彩」调剂。每件单拎出来都能和其他任意一件搭，适合日常随手抓。</p>
+        </div>
+        <div>
+          <h4>色牢与光泽</h4>
+          <p>所有色彩均以哑光质感呈现，避免高饱和度。面料光泽来自材质本身（真丝、铜氨丝、贡缎），而非染色处理。</p>
+        </div>
+      </div>
+
+      <span class="page-num left">04 / 12</span>
+    </section>
+
+    <!-- Section 5 · 面料库 -->
+    <section class="page">
+      <div class="eyebrow section-title">04 · Fabric Library</div>
+      <h2 class="section-heading">面料库</h2>
+
+      <div class="fabric-category">
+        <h3>01 · 棉质系列 / Cotton（日常主力）</h3>
+        <div class="fabric-items">
+          <div class="fabric-item"><span class="name">加捻棉</span><span class="desc">挺括有型，T恤上衣</span></div>
+          <div class="fabric-item"><span class="name">竹节棉</span><span class="desc">自然肌理，长袖T恤</span></div>
+          <div class="fabric-item"><span class="name">棉府绸</span><span class="desc">轻薄挺括，风衣外套</span></div>
+          <div class="fabric-item"><span class="name">长绒棉贡缎</span><span class="desc">细腻光泽，长裤</span></div>
+          <div class="fabric-item"><span class="name">棉牛仔布</span><span class="desc">石磨做旧，牛仔裤</span></div>
+          <div class="fabric-item"><span class="name">棉灯芯绒</span><span class="desc">8 wale 细条，休闲裤</span></div>
+        </div>
+      </div>
+
+      <div class="fabric-category">
+        <h3>02 · 丝质系列 / Silk（提升质感）</h3>
+        <div class="fabric-items">
+          <div class="fabric-item"><span class="name">铜氨丝</span><span class="desc">垂坠凉爽，短袖上衣</span></div>
+          <div class="fabric-item"><span class="name">丝棉混纺</span><span class="desc">轻盈透气，半裙</span></div>
+          <div class="fabric-item"><span class="name">真丝感面料</span><span class="desc">柔滑亲肤，衬衫</span></div>
+          <div class="fabric-item"><span class="name">天丝混纺</span><span class="desc">莱赛尔 + 亚麻，外套</span></div>
+          <div class="fabric-item"><span class="name">顺纡雪纺</span><span class="desc">顺纡肌理，连衣裙</span></div>
+          <div class="fabric-item"><span class="name">醋酸缎</span><span class="desc">三醋酸哑光，半裙</span></div>
+        </div>
+      </div>
+
+      <div class="fabric-category">
+        <h3>03 · 天然混纺 / Blend（舒适外套）</h3>
+        <div class="fabric-items">
+          <div class="fabric-item"><span class="name">亚麻棉</span><span class="desc">透气有骨感，薄外套</span></div>
+          <div class="fabric-item"><span class="name">丝涤混纺</span><span class="desc">挺括抗皱，重磅外套</span></div>
+          <div class="fabric-item"><span class="name">羊绒针织</span><span class="desc">软糯亲肤，针织短袖</span></div>
+          <div class="fabric-item"><span class="name">棉羊绒混纺</span><span class="desc">90/10 平针，针织衫</span></div>
+          <div class="fabric-item"><span class="name">贝壳扣 &amp; 牛角扣</span><span class="desc">天然材质</span></div>
+          <div class="fabric-item"><span class="name">棉织带 &amp; 本布包扣</span><span class="desc">隐形细节</span></div>
+        </div>
+      </div>
+
+      <div class="fabric-swatches">
+        <div class="fabric-sample fs-1"><span class="fs-label">SLUB COTTON 竹节棉</span></div>
+        <div class="fabric-sample fs-2"><span class="fs-label">COTTON POPLIN 棉府绸</span></div>
+        <div class="fabric-sample fs-3"><span class="fs-label">COTTON DENIM 棉牛仔</span></div>
+        <div class="fabric-sample fs-4"><span class="fs-label">SILK WOOL 丝毛</span></div>
+        <div class="fabric-sample fs-5"><span class="fs-label">LINEN 亚麻</span></div>
+        <div class="fabric-sample fs-6"><span class="fs-label">SILK POLY 丝涤</span></div>
+      </div>
+
+      <div style="margin-top:28px">
+        <div class="eyebrow" style="margin-bottom:8px">Fabric Pairing Rule</div>
+        <p class="body-text" style="font-size:13px;line-height:1.7;color:var(--muted)">软面料配硬廓形，硬面料配宽松剪裁；天然面料的肌理对比是重点，不依赖图案。</p>
+      </div>
+
+      <span class="page-num right">05 / 12</span>
+    </section>
+
+    <!-- Section 6 · 工艺与细节 -->
+    <section class="page">
+      <div class="eyebrow section-title">05 · Details &amp; Construction</div>
+      <h2 class="section-heading">工艺与细节 Details &amp; Construction</h2>
+
+        <div class="details-page">
+
+          <!-- 板块一：面料工艺 -->
+          <div class="craft-block">
+            <div class="craft-block-header">
+              <h3>面料工艺</h3>
+              <div class="craft-block-en">Fabrication</div>
+              <p class="craft-block-desc">全系列以天然面料为核心，用材质本身的质感说话。</p>
+            </div>
+            <ul class="craft-list">
+              <li><strong>加捻棉</strong>加捻处理使棉料更挺括有骨感</li>
+              <li><strong>竹节棉</strong>纱线粗细不均形成自然竹节肌理，透气有质感</li>
+              <li><strong>铜氨丝</strong>再生纤维素纤维，垂坠凉爽有柔和光泽</li>
+              <li><strong>长绒缎贡</strong>长绒棉缎纹织造，表面细腻有光泽</li>
+              <li><strong>棉府绸</strong>高支高密平纹织物，轻薄挺括适合外套</li>
+              <li><strong>亚麻棉</strong>透气有自然肌理，适合夏季薄外套</li>
+              <li><strong>丝涤混纺</strong>真丝与涤纶混纺，挺括抗皱有分量</li>
+              <li><strong>羊绒针织</strong>细针羊绒，软糯亲肤</li>
+            </ul>
+          </div>
+
+          <!-- 板块二：结构工艺 -->
+          <div class="craft-block">
+            <div class="craft-block-header">
+              <h3>结构工艺</h3>
+              <div class="craft-block-en">Construction</div>
+              <p class="craft-block-desc">每个结构都服务于穿着体验，简洁但不简单。</p>
+            </div>
+            <ul class="craft-list">
+              <li><strong>亨利领半开襟</strong>前门襟半开扣设计，方便穿脱，领口微敞</li>
+              <li><strong>一字领</strong>宽领型，露出锁骨线条，简约大气</li>
+              <li><strong>卷边袖口/下摆</strong>自然卷边处理，不锁边，休闲感</li>
+              <li><strong>落肩设计</strong>肩线下移，营造松弛休闲感</li>
+              <li><strong>风衣门襟</strong>经典翻领+暗门襟，利落有型</li>
+            </ul>
+          </div>
+
+          <!-- 板块三：裤型工艺 -->
+          <div class="craft-block">
+            <div class="craft-block-header">
+              <h3>裤型工艺</h3>
+              <div class="craft-block-en">Trousers</div>
+              <p class="craft-block-desc">裤型是本系列重点，兼顾舒适与修饰腿型。</p>
+            </div>
+            <ul class="craft-list">
+              <li><strong>双褶裤腰</strong>裤腰双褶设计，增加松量，复古立体</li>
+              <li><strong>翻边裤脚</strong>牛仔裤脚翻折处理，增加细节层次</li>
+              <li><strong>茧型剪裁</strong>裤腿中段微宽、上下收窄，藏肉舒适</li>
+              <li><strong>阔腿直筒</strong>宽松垂坠，修饰腿型</li>
+              <li><strong>9分长度</strong>露出脚踝，利落显高</li>
+            </ul>
+          </div>
+
+        </div>
+
+      <span class="page-num left">06 / 12</span>
+    </section>
+
+    <!-- Section 7 · 廓形 -->
+    <section class="page">
+      <div class="eyebrow section-title">06 · Silhouette</div>
+      <h2 class="section-heading">廓形</h2>
+
+      <div class="silhouette-grid">
+        <div class="silhouette-card">
+          <div class="sil-figure"><img src="https://aka.doubaocdn.com/s/QrNzm33NjA" alt="Cocoon Silhouette" /></div>
+          <h3>茧型 Cocoon</h3>
+          <div class="sil-en">微收廓形</div>
+          <p>裤子和外套的微收廓形，上宽下窄，藏肉舒适。代表单品为茧型裤、落肩外套。传递松弛、随意、不刻意的日常气质。</p>
+        </div>
+        <div class="silhouette-card">
+          <div class="sil-figure"><img src="https://aka.doubaocdn.com/s/ztWu9hDXpF" alt="Straight Silhouette" /></div>
+          <h3>直筒 Straight</h3>
+          <div class="sil-en">H 型剪裁</div>
+          <p>H 型剪裁，干净利落，不贴身不紧绷。适用于直筒裤、直身连衣裙、衬衫。给身体留有余地，又不显得拖沓。</p>
+        </div>
+        <div class="silhouette-card">
+          <div class="sil-figure"><img src="https://aka.doubaocdn.com/s/wVl5IGIMXG" alt="Boxy Silhouette" /></div>
+          <h3>箱型 Boxy</h3>
+          <div class="sil-en">方正轮廓</div>
+          <p>箱型外套，直肩方正轮廓，短款剪裁，丝毛面料挺括有型。利落直角肩线配合直筒腰身，传递现代、简洁、有力量的日常气场。</p>
+        </div>
+      </div>
+
+      <div class="silhouette-formula">
+        <div class="label">Silhouette Contrast Formula</div>
+        <div class="formula">
+          宽松上衣 <em>×</em> 直筒下装 &nbsp;·&nbsp; 挺括外套 <em>×</em> 柔软内搭 &nbsp;·&nbsp; 整体松量平衡<br />
+          <em style="font-size:14px">不全身都宽，用版型对冲保持造型呼吸感</em>
+        </div>
+      </div>
+
+      <span class="page-num right">07 / 12</span>
+    </section>
+
+    <!-- Section 8 · Look Unit 1 -->
+    <section class="page">
+      <div class="eyebrow section-title">07 · Look Series Unit 1</div>
+      <div class="look-header">
+        <h2>Urban Sail</h2>
+        <div class="look-sub">都市通勤 · Look 01 — 12</div>
+      </div>
+
+      <div class="look-grid">
+        <div class="look-card">
+          <div class="look-img u1-1" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/0pu2fnRjCm" alt="Look 01 翻边条纹牛仔裤加捻棉上衣" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 01</span>
+          </div>
+          <div class="look-info"><span class="look-name">翻边条纹牛仔裤 + 加捻棉上衣</span><span class="look-fabric">Cotton Denim</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-2" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/nUZUHtRvam" alt="Look 02 炭黑无领长风衣" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num">Look 02</span>
+          </div>
+          <div class="look-info"><span class="look-name">铜氨丝短袖 + 茧型牛仔裤</span><span class="look-fabric">Cupro Denim</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-3" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/mYCPejxL5B" alt="Look 03 羊绒针织短袖上衣蓝色牛仔阔腿裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 03</span>
+          </div>
+          <div class="look-info"><span class="look-name">羊绒针织短袖上衣 + 蓝色牛仔阔腿裤</span><span class="look-fabric">Cashmere Denim</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-4" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/fkIz5hRRUK" alt="Look 04 紫色V领T恤卡其色阔腿裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 04</span>
+          </div>
+          <div class="look-info"><span class="look-name">亚麻棉短袖上衣 + 浅棕色牛仔裤</span><span class="look-fabric">Linen Cotton Denim</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-5" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/dL0VdtcL2K" alt="Look 05 棉布前门襟亨利上衣长绒缎贡长裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 05</span>
+          </div>
+          <div class="look-info"><span class="look-name">棉布前门襟亨利上衣 + 长绒缎贡长裤</span><span class="look-fabric">Cotton Satin</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-6" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/6mG1g06o6l" alt="Look 06 丝棉印花连衣裙" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 06</span>
+          </div>
+          <div class="look-info"><span class="look-name">竹节棉一字领卷边长袖T上衣 藏青色</span><span class="look-fabric">Slub Cotton</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-7" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/VoQqkaLGbZ" alt="Look 07 丝棉印花半裙" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 07</span>
+          </div>
+          <div class="look-info"><span class="look-name">丝棉印花半裙</span><span class="look-fabric">Silk Cotton Print</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-8" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/EEIwkiUq3u" alt="Look 08" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 08</span>
+          </div>
+          <div class="look-info"><span class="look-name">竹节棉一字领卷边长袖T上衣</span><span class="look-fabric">Slub Cotton</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-9" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/UcYkkS7XWT" alt="Look 09 粉色亚麻外套白色9分裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 09</span>
+          </div>
+          <div class="look-info"><span class="look-name">粉色亚麻外套 + 白色9分裤</span><span class="look-fabric">Linen Cotton</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-10" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/A2jzskxfbb" alt="Look 10 棉府绸风衣茧型9分裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 10</span>
+          </div>
+          <div class="look-info"><span class="look-name">棉府绸风衣 + 茧型9分裤</span><span class="look-fabric">Cotton Poplin</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-11" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/by7i2teRQN" alt="Look 11 丝涤卡其色外套7分瑜伽裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 11</span>
+          </div>
+          <div class="look-info"><span class="look-name">丝涤卡其色外套 + 7分瑜伽裤</span><span class="look-fabric">Silk Polyester</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u1-12" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/Lq34PgRkrN" alt="Look 12 丝涤重磅外套双摺休闲裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 12</span>
+          </div>
+          <div class="look-info"><span class="look-name">丝涤重磅外套 + 双摺休闲裤</span><span class="look-fabric">Silk Polyester</span></div>
+        </div>
+      </div>
+
+      <span class="page-num left">08 / 12</span>
+    </section>
+
+    <!-- Section 9 · Look Unit 2 -->
+    <section class="page">
+      <div class="eyebrow section-title">08 · Look Series Unit 2</div>
+      <div class="look-header">
+        <h2>Soft Tailoring 精致剪裁</h2>
+        <div class="look-sub">Look 13 — 18</div>
+      </div>
+      <p class="look-desc">以丝毛、真丝斜纹等贵价面料为主，搭配拉毛工艺、西装结构和蕾丝细节，适合通勤、会议、轻商务等需要体面的场合。</p>
+
+      <div class="look-grid">
+        <div class="look-card">
+          <div class="look-img u2-1" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/cWxGVZwF7E" alt="Look 13 丝毛套装" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 13</span>
+          </div>
+          <div class="look-info"><span class="look-name">丝毛套装</span><span class="look-fabric">Silk Wool</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u2-2" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/Ov9fYE3sAk" alt="Look 14 丝毛箱型外套加半裙" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 14</span>
+          </div>
+          <div class="look-info"><span class="look-name">丝毛箱型外套 + 半裙</span><span class="look-fabric">Silk Wool</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u2-3" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/X4QS7jR5lL" alt="Look 15 纯棉拉毛针织短袖加斜纹真丝裤" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 15</span>
+          </div>
+          <div class="look-info"><span class="look-name">纯棉拉毛针织短袖 + 斜纹真丝裤</span><span class="look-fabric">Cotton Knit / Silk Twill</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u2-4" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/UMGHjLFWVj" alt="Look 16 西装外套加蕾丝刺绣裙" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 16</span>
+          </div>
+          <div class="look-info"><span class="look-name">西装外套 + 蕾丝刺绣裙</span><span class="look-fabric">Wool / Lace Embroidery</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u2-5" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/aMmLWQThLi" alt="Look 17" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 17</span>
+          </div>
+          <div class="look-info"><span class="look-name">Look 17</span><span class="look-fabric">&nbsp;</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u2-6" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/heuSWXthkU" alt="Look 18" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 18</span>
+          </div>
+          <div class="look-info"><span class="look-name">Look 18</span><span class="look-fabric">&nbsp;</span></div>
+        </div>
+      </div>
+
+      <span class="page-num left">09 / 12</span>
+    </section>
+
+    <!-- Section 10 · Look Unit 3 -->
+    <section class="page">
+      <div class="eyebrow section-title">09 · Look Series Unit 3</div>
+      <div class="look-header">
+        <h2>Relaxed Occasion</h2>
+        <div class="look-sub">轻场合 · Look 19 —</div>
+      </div>
+
+      <div class="look-grid">
+        <div class="look-card">
+          <div class="look-img u3-1" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/WOECs1h1E3" alt="Look 19" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 19</span>
+          </div>
+          <div class="look-info"><span class="look-name">Look 19</span><span class="look-fabric">&nbsp;</span></div>
+        </div>
+        <div class="look-card">
+          <div class="look-img u3-2" style="background:none">
+            <img src="https://aka.doubaocdn.com/s/v8iPoGEjOT" alt="Look 20" style="width:100%;height:100%;object-fit:cover;display:block" />
+            <span class="look-num" style="color:rgba(42,42,42,0.5)">Look 20</span>
+          </div>
+          <div class="look-info"><span class="look-name">Look 20</span><span class="look-fabric">&nbsp;</span></div>
+        </div>
+      </div>
+
+      <span class="page-num left">10 / 12</span>
+    </section>
+
+    <!-- Section 11 · 单杆搭配系统 -->
+    <section class="page">
+      <div class="eyebrow section-title">10 · Styling Logic</div>
+      <h2 class="section-heading">单杆搭配系统</h2>
+
+      <div class="styling-grid">
+        <div class="styling-card">
+          <div class="sc-num">Formula · 01</div>
+          <h3>硬软对冲公式</h3>
+          <ul>
+            <li>挺括西装 × 垂坠吊带</li>
+            <li>厚针织 × 柔半裙</li>
+            <li>结构风衣 × 轻盈连衣裙</li>
+            <li>硬面料在外，软面料贴身</li>
+            <li>重量感逐层递减</li>
+          </ul>
+          <div class="formula-eq">Structure × Fluid = Balance</div>
+        </div>
+        <div class="styling-card">
+          <div class="sc-num">Formula · 02</div>
+          <h3>色彩搭配公式</h3>
+          <ul>
+            <li>同色系深浅叠加（米白 + 燕麦 + 沙金）</li>
+            <li>冷暖对比（暖米 + 冷蓝）</li>
+            <li>深锚点亮（全身浅 + 深褐鞋）</li>
+            <li>每套造型主色 ≤ 2 种</li>
+            <li>点缀色 ≤ 1 种，占比 &lt; 10%</li>
+          </ul>
+          <div class="formula-eq">Monotone + One Accent = Quiet</div>
+        </div>
+        <div class="styling-card">
+          <div class="sc-num">Formula · 03</div>
+          <h3>叠穿逻辑</h3>
+          <ul>
+            <li>内长外短 / 内短外长交替</li>
+            <li>领口层次：圆 + V + 衬衫领</li>
+            <li>袖口露出：内搭袖口长于外套 2cm</li>
+            <li>下摆差：高低错落 8–12cm</li>
+            <li>春秋三件叠 / 夏季两件叠</li>
+          </ul>
+          <div class="formula-eq">Layer by Length, Not by Thickness</div>
+        </div>
+        <div class="styling-card">
+          <div class="sc-num">Formula · 04</div>
+          <h3>配饰语言</h3>
+          <ul>
+            <li>皮质腰带——收束宽松廓形</li>
+            <li>细针织围巾——搭肩或系包</li>
+            <li>乐福鞋 / 低跟玛丽珍</li>
+            <li>小号托特 / 软皮 hobo</li>
+            <li>银饰小耳钉 + 细链，拒绝夸张</li>
+          </ul>
+          <div class="formula-eq">Accessories as Whispers, Not Statements</div>
+        </div>
+      </div>
+
+      <span class="page-num right">11 / 12</span>
+    </section>
+
+    <!-- Section 12 · 设计总结 -->
+    <section class="page conclusion">
+      <div class="conclusion-brand">JIAYING CHEN</div>
+      <div class="conclusion-collection">A Collection by JIAYING CHEN</div>
+
+      <div class="conclusion-divider"></div>
+
+      <div class="conclusion-series">
+        <div class="cs-name">THE CASUAL</div>
+        <div class="cs-sub">Effortless Everyday &nbsp;·&nbsp; 2026SS</div>
+      </div>
+
+      <p class="conclusion-tagline">Designed for the quiet confidence of everyday life.</p>
+
+      <span class="page-num left">12 / 12</span>
+    </section>
+
+  </body>
+</html>
